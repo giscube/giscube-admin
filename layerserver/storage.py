@@ -113,7 +113,7 @@ class ThumbnailFileSystemStorageMixin(object):
         if im:
             # generate thumbnail
             size = (self.thumbnail_width, self.thumbnail_height)
-            im.thumbnail(size, Image.ANTIALIAS)
+            im.thumbnail(size, Image.LANCZOS)
             buffer = io.BytesIO()
             im.save(buffer, format=format)
 

@@ -1,9 +1,9 @@
-celery==5.2.2
-Django==5.2.0
+celery==5.7.0
+Django==5.2.19
 django-admin-list-filter-dropdown==1.0.3
 django-admin-rangefilter==0.9.0
 django-cas-ng==3.6.0
-django-celery-results==2.2.0
+django-celery-results==2.6.0
 django-colorfield==0.3.2
 django-cors-headers==3.5.0
 django-db-logger==0.1.12
@@ -22,16 +22,18 @@ djangorestframework-gis==1.0
 drf-ujson2==1.6.1
 OWSLib==0.33.0
 pdf2image==1.11.0
-Pillow==9.0.1
-psycopg2==2.9.10 --no-binary psycopg2
+Pillow==11.3.0
+psycopg2==2.9.13 --no-binary psycopg2
 -e git+https://github.com/giscube/tilecache.git@python3#egg=TileCache&subdirectory=tilecache
-redis==3.5.3
+# TileCache imports the cgi module, removed in Python 3.13
+legacy-cgi==2.6.4
+redis==8.2.0  # kombu 5.7 redis transport: >=6.4,<9
 requests==2.28.2
 urllib3==1.26.16
 sentry-sdk==0.14.0
 tablib==3.0.0
-ujson==5.2.0
-GDAL==3.8.4
+ujson==5.11.0
+GDAL==3.12.2
 flower==2.0.1
 celery-progress==0.5
 django-two-factor-auth==1.16.0
