@@ -8,7 +8,7 @@ class TileCacheModelMixin(models.Model):
     tilecache_enabled = models.BooleanField(_('enabled'), default=False)
     tilecache_bbox = models.CharField(
         _('BBOX'), max_length=255, blank=True, null=True,
-        help_text='The format is: xmin,ymin,xmin,xmax. BBOX coordinates must be in EPSG:4326'
+        help_text='The format is: xmin,ymin,xmax,ymax (lon,lat order, e.g. 2.0,41.4,2.1,41.5). BBOX coordinates must be in EPSG:4326'
     )
     tilecache_minzoom_level = models.SmallIntegerField(
         _('minimum zoom level'),
